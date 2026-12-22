@@ -58,7 +58,10 @@ Microsoft Excel (filters, joins, formulas), Word, and a structured evidence trai
 
 ## Contact
 
-Connect with me on LinkedIn: `<!-- TODO: paste your LinkedIn URL -->`
+Connect with me on LinkedIn: 'www.linkedin.com/in/'
+divya-sunil-raj26
+Vanity URL name
+
 
 ## Disclaimer
 
